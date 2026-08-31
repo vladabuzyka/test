@@ -1,0 +1,10 @@
+p {
+    font-family: monospace;
+    font-size: 205px;
+    font-weight: 150;
+    line-height: 30px;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: capitalize;
+
+}
