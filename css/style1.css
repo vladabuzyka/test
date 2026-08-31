@@ -1,7 +1,7 @@
 p {
     font-family: monospace;
     font-size: 15px;
-    font-weight: 100;
+    font-weight: 340;
     line-height: 30px;
     text-align: center;
     text-decoration: underline;
@@ -13,5 +13,5 @@ a {
     text-decoration: none;
 }
 ul {
-    list-style: none;
+    list-style: circle;
 }
