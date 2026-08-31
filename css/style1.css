@@ -1,5 +1,5 @@
 p {
-    font-family: monospace;
+    font-family: 'Times New Roman', Times, serif;
     font-size: 15px;
     font-weight: 100;
     line-height: 30px;
@@ -10,8 +10,8 @@ p {
 }
 
 a {
-    text-decoration: none;
+    text-decoration: underline;
 }
 ul {
-    list-style: none;
+    list-style: decimal;
 }
