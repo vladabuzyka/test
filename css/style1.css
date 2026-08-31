@@ -1,0 +1,17 @@
+p {
+    font-family: monospace;
+    font-size: 15px;
+    font-weight: 100;
+    line-height: 30px;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: capitalize;
+
+}
+
+a {
+    text-decoration: none;
+}
+ul {
+    list-style: none;
+}

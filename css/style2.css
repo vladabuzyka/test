@@ -1,0 +1,17 @@
+*{
+    box-sizing: border-box;
+}
+.box {
+    width: 150px;
+    height: 150px;
+    border: 1px solid black;
+}
+.box1 {
+    background-color: brown;
+    margin: ;
+    padding: 10px;
+}
+.box2 {
+    background-color: blue;
+    margin: ;
+}
